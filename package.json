@@ -1,34 +1,25 @@
 {
-  "name": "finance_tracker",
+  "name": "django-vite-demo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
-    "build": "vite build"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/madayuki1/expense_tracker.git"
+    "build": "vite build",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/madayuki1/expense_tracker/issues"
-  },
-  "homepage": "https://github.com/madayuki1/expense_tracker#readme",
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.1",
-    "@vitejs/plugin-react": "^6.0.2",
-    "vite": "^8.0.16"
+    "@tailwindcss/vite": "^4.1.16",
+    "@vitejs/plugin-react": "^5.1.0",
+    "vite": "^7.1.12"
   },
   "dependencies": {
-    "lodash": "^4.18.1",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "tailwindcss": "^4.3.1"
+    "lodash": "^4.17.21",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   }
 }
